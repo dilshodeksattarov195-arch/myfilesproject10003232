@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "databaseparse",
+        "uuid": 2297952,
+        "checksum": "swxba"
+    },
+    "settings": {
+        "retries": 4,
+        "enabled": true,
+        "mode": "staging"
+    }
+}
